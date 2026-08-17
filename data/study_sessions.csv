@@ -1,0 +1,14 @@
+date,subject,duration_minutes,study_type,time_of_day,focus_rating
+2026-08-06,Mathematics,30,Revision,Morning,5
+2026-08-08,Python,25,Learning,Afternoon,3
+2026-08-08,History,60,Learning,Afternoon,5
+2026-08-09,Mathematics,50,Practice,Morning,3
+2026-08-09,English,45,Practice,Afternoon,3
+2026-08-10,Python,25,Assignment,Morning,3
+2026-08-11,History,45,Learning,Night,4
+2026-08-13,Python,60,Practice,Evening,4
+2026-08-13,Mathematics,75,Learning,Morning,5
+2026-08-14,Physics,25,Revision,Morning,4
+2026-08-15,English,75,Practice,Afternoon,3
+2026-08-16,Mathematics,75,Practice,Morning,4
+2026-08-17,History,75,Revision,Afternoon,4
